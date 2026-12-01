@@ -50,7 +50,7 @@
     "lint-staged": "^17.6.0",
     "npm-run-all2": "^9.0.4",
     "ress": "^6.0.0",
-    "sass": "^1.107.1",
+    "sass": "^1.108.2",
     "typescript": "npm:@typescript/typescript6@^6.0.2",
     "vite": "^8.3.5",
     "vite-plugin-vue-devtools": "^8.2.1",
